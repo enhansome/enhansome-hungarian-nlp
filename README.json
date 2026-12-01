@@ -66,11 +66,11 @@
                 "id": 330707034,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-11-27T11:32:36Z",
+                "last_commit": "2026-12-01T10:54:47Z",
                 "open_issues": 7,
                 "owner": "adbar",
                 "repo": "simplemma",
-                "stars": 220,
+                "stars": 221,
                 "topics": [
                   "corpus-tools",
                   "language-detection",
@@ -125,7 +125,7 @@
                 "open_issues": 1,
                 "owner": "AragonerUA",
                 "repo": "SampoNLP",
-                "stars": 8,
+                "stars": 7,
                 "topics": [
                   "data-cleaning",
                   "estonian",
@@ -386,11 +386,11 @@
                 "id": 104854615,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-30T08:02:20Z",
+                "last_commit": "2026-12-01T08:40:55Z",
                 "open_issues": 104,
                 "owner": "stanfordnlp",
                 "repo": "stanza",
-                "stars": 7926,
+                "stars": 7925,
                 "topics": [
                   "artificial-intelligence",
                   "corenlp",
@@ -1074,8 +1074,8 @@
                 "id": 1334866216,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-08T11:35:12Z",
-                "open_issues": 0,
+                "last_commit": "2026-12-01T10:14:01Z",
+                "open_issues": 6,
                 "owner": "aporkolab",
                 "repo": "Kalliope",
                 "stars": 0,
@@ -1266,10 +1266,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-10-29T16:42:13Z",
-                    "open_issues": 175,
+                    "open_issues": 177,
                     "owner": "openai",
                     "repo": "gpt-oss",
-                    "stars": 20574,
+                    "stars": 20578,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:16:47.418Z"
@@ -1787,7 +1787,7 @@
                     "open_issues": 4,
                     "owner": "alexa",
                     "repo": "massive",
-                    "stars": 579,
+                    "stars": 580,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:16:47.418Z"
@@ -2093,7 +2093,7 @@
                 "language": "Makefile",
                 "license": "NOASSERTION",
                 "last_commit": "2024-03-05T18:07:27Z",
-                "open_issues": 7,
+                "open_issues": 4,
                 "owner": "whosonfirst-data",
                 "repo": "whosonfirst-data-admin-hu",
                 "stars": 1,
@@ -2348,7 +2348,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T09:06:48.490Z",
+    "last_updated": "2026-12-01T16:42:33.260Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of NLP resources for Hungarian",
