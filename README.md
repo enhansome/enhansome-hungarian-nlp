@@ -99,7 +99,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 
 ### Pipelines with Hungarian NLP components
 
-* [Stanza](https://github.com/stanfordnlp/stanza) ⭐ 7,925 | 🐛 104 | 🌐 Python | 📅 2026-12-01 👌🚀💯 is a Python NLP Library for Many Human Languages
+* [Stanza](https://github.com/stanfordnlp/stanza) ⭐ 7,926 | 🐛 104 | 🌐 Python | 📅 2026-12-02 👌🚀💯 is a Python NLP Library for Many Human Languages
 * [trankit](https://github.com/nlp-uoregon/trankit) ⭐ 796 | 🐛 41 | 🌐 Python | 📅 2025-07-22 👌🚀💯 A Light-Weight Transformer-based Python Toolkit for Multilingual Natural Language Processing
 * [HuSpaCy](https://github.com/huspacy/huspacy) ⭐ 195 | 🐛 3 | 🌐 Python | 📅 2026-11-16 👌🚀💯 Industrial-strength Hungarian Natural Language Processing
 * [emtsv](https://github.com/dlt-rilmta/emtsv) ⭐ 33 | 🐛 7 | 🌐 Python | 📅 2026-11-07 👌💯 is a text processing system with inter-module communication via tsv + REST API
@@ -161,7 +161,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 * [Diacritics\_restoration](https://github.com/aielte-research/Diacritics_restoration) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2025-01-05 🚀💯 Lightweight Diacritics Restoration with Dilated Convolutional Neural Networks
 * [emLam](https://github.com/dlt-rilmta/emLam) ⭐ 3 | 🐛 3 | 🌐 Python | 📅 2020-04-05 👌🚀💯 Preprocessing scripts for Hungarian Language Modeling
 * [anonymizer\_hu](https://github.com/nytud/anonymizer_hu) ⭐ 1 | 🐛 0 | 🌐 Python | 📅 2022-08-18 🚀💯 The Hungarian anonymization tool for CURLICAT
-* [Kalliopé](https://github.com/aporkolab/Kalliope) ⭐ 0 | 🐛 6 | 🌐 Java | 📅 2026-12-01 👌🚀💯 Hungarian verse scansion, metre and rhyme-scheme analyzer with web demo, Docker image and REST API
+* [Kalliopé](https://github.com/aporkolab/Kalliope) ⭐ 0 | 🐛 0 | 🌐 Java | 📅 2026-12-01 👌🚀💯 Hungarian verse scansion, metre and rhyme-scheme analyzer with web demo, Docker image and REST API
 
 ## Language models
 
@@ -171,7 +171,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 * [ELMo Representations](https://github.com/HIT-SCIR/ELMoForManyLangs) ⭐ 1,459 | 🐛 53 | 🌐 Python | 📅 2021-05-19 Deep contextualized word representation trained for many languages 🏛️
 * [Conceptnet Numberbatch](https://github.com/commonsense/conceptnet-numberbatch) ⭐ 1,324 | 🐛 10 | 🌐 Python | 📅 2022-07-18 Conceptnet numberbatch multi- and cross-lingual semantic word embeddings
 * [BytePair Embeddings](https://github.com/bheinzerling/bpemb) ⭐ 1,228 | 🐛 6 | 🌐 Python | 📅 2024-10-01 pretrained subword embeddings, including Hungarian, downloadable in many formats
-* [FastText\_multilingual](https://github.com/Babylonpartners/fastText_multilingual) ⭐ 1,200 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2023-03-10 Multilingual word vectors in 78 languages
+* [FastText\_multilingual](https://github.com/Babylonpartners/fastText_multilingual) ⭐ 1,199 | 🐛 11 | 🌐 Jupyter Notebook | 📅 2023-03-10 Multilingual word vectors in 78 languages
 * [fastText Wikipedia](https://fasttext.cc/docs/en/pretrained-vectors.html) pre-trained word vectors for 90 languages, trained on Wikipedia using fastText.
 * [fastText Common Crawl & Wikipedia](https://fasttext.cc/docs/en/crawl-vectors.html) pre-trained word vectors for 157 languages, trained on Wikipedia and the Common Crawl using fastText's CBOW model.
 * [polyglot vectors](https://sites.google.com/site/rmyeid/projects/polyglot) polyglot embeddings on Wikipedia
@@ -204,7 +204,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 
 #### General multilingual large language models
 
-* [gpt-oss](https://gpt-oss.com/) is a multilingual LLM that also speaks Hungarian([Hugging Face](https://huggingface.co/openai/gpt-oss-120b), [GitHub](https://github.com/openai/gpt-oss) ⭐ 20,578 | 🐛 177 | 🌐 Python | 📅 2026-10-29)
+* [gpt-oss](https://gpt-oss.com/) is a multilingual LLM that also speaks Hungarian([Hugging Face](https://huggingface.co/openai/gpt-oss-120b), [GitHub](https://github.com/openai/gpt-oss) ⭐ 20,583 | 🐛 173 | 🌐 Python | 📅 2026-10-29)
 * [Google Gemma 3](https://huggingface.co/blog/gemma3) is a multilingual LLM that also speaks Hungarian
 * [EuroLLM](https://huggingface.co/utter-project/models) is a multilingual LLM that also speaks Hungarian
 
@@ -271,14 +271,14 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
   * [HuCommitmentBank](https://github.com/nytud/HuCommitmentBank) ⭐ 0 | 🐛 1 | 📅 2025-01-17 is a corpus of naturally occurring discourses whose final sentence contains a clause-embedding predicate under an entailment canceling operator.
   * [HuWNLI](https://github.com/nytud/HuWNLI) ⭐ 0 | 🐛 0 | 📅 2023-01-17 Anaphora resolution datasets for Hungarian as an inference task
   * [HuRTE](https://github.com/nytud/HuRTE) ⭐ 0 | 🐛 1 | 📅 2025-01-17 is the Hungarian version of the Recognizing Textual Entailment datasets
-* [ELTE Poetry Corpus](https://github.com/ELTE-DH/poetry-corpus) ⭐ 10 | 🐛 1 | 📅 2025-09-29 is a database of complete poems of 50 Hungarian canonical poets together with the sound devices of the poems and the grammatical features of words in XML format
+* [ELTE Poetry Corpus](https://github.com/ELTE-DH/poetry-corpus) ⭐ 10 | 🐛 1 | 📅 2026-12-02 is a database of complete poems of 50 Hungarian canonical poets together with the sound devices of the poems and the grammatical features of words in XML format
 * [Universal Dependencies](https://github.com/UniversalDependencies/UD_Hungarian) ⭐ 7 | 🐛 1 | 📅 2026-11-10
-* [ELTE Novel Corpus](https://github.com/ELTE-DH/regenykorpusz) ⭐ 5 | 🐛 0 | 📅 2026-11-11 is a database of 400 Hungarian novels (with the annotation of structural units and the grammatical features of words in TEI XML format)
+* [ELTE Novel Corpus](https://github.com/ELTE-DH/regenykorpusz) ⭐ 5 | 🐛 0 | 📅 2026-12-02 is a database of 400 Hungarian novels (with the annotation of structural units and the grammatical features of words in TEI XML format)
 * [KorKor Pilotcorpus](https://github.com/vadno/korkor_pilot) ⭐ 4 | 🐛 0 | 🌐 Python | 📅 2023-02-10 is a gold standard corpus consisting of multiple layers such as dependency parse and coreference annotations
 * [PrevCons](https://github.com/kagnes/prevcons) ⭐ 2 | 🐛 0 | 📅 2021-09-10 is a database of 21K hapaxes of verbs with verbal prefixes
-* [Hungarian Folk Song Corpus](https://github.com/ELTE-DH/folk-song-corpus) ⭐ 2 | 🐛 0 | 📅 2026-06-23 is a corpus of Hungarian folk songs in TEI XML
+* [Hungarian Folk Song Corpus](https://github.com/ELTE-DH/folk-song-corpus) ⭐ 2 | 🐛 0 | 📅 2026-12-02 is a corpus of Hungarian folk songs in TEI XML
 * [NerKor 1.41e](https://github.com/novakat/NYTK-NerKor-Cars-OntoNotesPP) ⭐ 1 | 🐛 0 | 📅 2022-02-17 A 1M+-token Hungarian named entity dataset with \~30 entity types derived from NYTK-NerKor
-* [ELTE Drama Corpus](https://github.com/ELTE-DH/drama-corpus) ⭐ 1 | 🐛 2 | 📅 2026-06-22 is a database of 58 dramas (with the annotation of structural units and the grammatical features of words in TEI XML format)
+* [ELTE Drama Corpus](https://github.com/ELTE-DH/drama-corpus) ⭐ 1 | 🐛 2 | 📅 2026-12-02 is a database of 58 dramas (with the annotation of structural units and the grammatical features of words in TEI XML format)
 * [HAPP](https://github.com/nytud/HAPP) ⭐ 1 | 🐛 0 | 📅 2024-02-19 is the Hungarian translation of the Definite Pronoun Resolution Dataset
 * [HunEmPoli](https://github.com/uveges/HunEmPoli_corpus) ⭐ 0 | 🐛 0 | 📅 2022-12-09 corpus was built using pre-agenda speeches of the Hungarian National Assembly (2014-2018) and consists of 764008 tokens/36475 sentences. Aspect level emotion annotation, with 39840 identified emotions, in addition, marked the keywords that evoked the emotion.
 * [CoNLL 2017: Automatically Annotated Raw Texts and Word Embeddings](https://lindat.mff.cuni.cz/repository/xmlui/handle/11234/1-1989) Automatic segmentation, tokenization and morphological and syntactic annotations of raw texts in 45 languages, generated by [UDPipe](https://ufal.mff.cuni.cz/udpipe), together with word embeddings of dimension 100 computed from lowercased texts by [word2vec](https://code.google.com/archive/p/word2vec/)
@@ -309,7 +309,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 
 #### Parallel corpora
 
-* [MASSIVE dataset](https://github.com/alexa/massive) ⭐ 580 | 🐛 4 | 🌐 Python | 📅 2022-11-28 is a parallel dataset of > 1M utterances across 51 languages with annotations for the Natural Language Understanding tasks of intent prediction and slot annotation.
+* [MASSIVE dataset](https://github.com/alexa/massive) ⭐ 581 | 🐛 4 | 🌐 Python | 📅 2022-11-28 is a parallel dataset of > 1M utterances across 51 languages with annotations for the Natural Language Understanding tasks of intent prediction and slot annotation.
 * [Hungarian-Russian Prisoner of War Database](https://github.com/dlt-rilmta/hadifogoly-adatbazis) ⭐ 23 | 🐛 0 | 🌐 Python | 📅 2021-05-03
 * [parallelbible](https://github.com/nytud/parallelbible) ⭐ 1 | 🐛 2 | 📅 2025-04-29 The Parallel Bible Corpus is based on the historical text material of the Old Hungarian Corpus, as its database contains all of the Old and Middle Hungarian Bible translations which are available in this corpus. The King James Bible and three Finnish translations are included in the database as well.
 * [PWS](https://github.com/nytud/PWS) ⭐ 0 | 🐛 0 | 🌐 TeX | 📅 2023-02-07 is a parallel collection of the Winograd schemas in seven languages (including Hungarian)
@@ -332,7 +332,7 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 * [panmorph](https://github.com/dlt-rilmta/panmorph) ⭐ 4 | 🐛 0 | 📅 2021-03-10 Tagsets and description of Hungarian morphological analysers.
 * [PrevLex](https://github.com/kagnes/prevlex) ⭐ 0 | 🐛 0 | 📅 2021-06-02 List of phrasal verbs
 * [hun\_ner\_checklist](https://github.com/szegedai/hun_ner_checklist) ⭐ 0 | 🐛 0 | 🌐 Python | 📅 2021-01-26 CHECKLIST diagnostic test cases for Hungarian Named Entity Recognition
-* [Hungarian Rhyming Dictionary](https://github.com/ELTE-DH/rhyming-dictionary) ⭐ 0 | 🐛 0 | 📅 2025-09-29 is an automatically generated rhyming dictionary of Hungarian canonical poetry
+* [Hungarian Rhyming Dictionary](https://github.com/ELTE-DH/rhyming-dictionary) ⭐ 0 | 🐛 0 | 📅 2026-12-02 is an automatically generated rhyming dictionary of Hungarian canonical poetry
 * [morphdb.hu](http://mokk.bme.hu/resources/morphdb-hu/) is an open source morphological database of Hungarian, consisting of a lexicon and morphological grammar that are based on well-founded theoretical decisions.
 * [Hungarian Sentiment Lexicon](https://opendata.hu/dataset/hungarian-sentiment-lexicon) The dictionaries were manually created on the basis of Wordnet-Affect lexicons.
 * [poltextLAB's sentiment lexicons](https://web.archive.org/web/20250428042259/https://github.com/poltextlab/sentiment_hun) Highly accurate sentiment lexicons for analysing news data
@@ -428,4 +428,4 @@ Sections are split by artifact type: **Tools** are task-specific systems you can
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
