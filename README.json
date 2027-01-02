@@ -66,11 +66,11 @@
                 "id": 330707034,
                 "language": "Python",
                 "license": "MIT",
-                "last_commit": "2026-12-01T10:54:47Z",
-                "open_issues": 7,
+                "last_commit": "2026-12-29T15:49:51Z",
+                "open_issues": 6,
                 "owner": "adbar",
                 "repo": "simplemma",
-                "stars": 221,
+                "stars": 226,
                 "topics": [
                   "corpus-tools",
                   "language-detection",
@@ -290,7 +290,7 @@
                 "open_issues": 48,
                 "owner": "dbpedia-spotlight",
                 "repo": "dbpedia-spotlight",
-                "stars": 761,
+                "stars": 760,
                 "topics": [
                   "content-tagging",
                   "dbpedia-spotlight",
@@ -386,11 +386,11 @@
                 "id": 104854615,
                 "language": "Python",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-02T17:02:29Z",
-                "open_issues": 104,
+                "last_commit": "2027-01-01T19:57:36Z",
+                "open_issues": 116,
                 "owner": "stanfordnlp",
                 "repo": "stanza",
-                "stars": 7926,
+                "stars": 7961,
                 "topics": [
                   "artificial-intelligence",
                   "corenlp",
@@ -422,7 +422,7 @@
                 "open_issues": 41,
                 "owner": "nlp-uoregon",
                 "repo": "trankit",
-                "stars": 796,
+                "stars": 795,
                 "topics": [
                   "adapters",
                   "artificial-intelligence",
@@ -461,7 +461,7 @@
                 "open_issues": 3,
                 "owner": "huspacy",
                 "repo": "huspacy",
-                "stars": 195,
+                "stars": 194,
                 "topics": [
                   "dependency-parsing",
                   "hungarian",
@@ -658,7 +658,7 @@
                 "open_issues": 49,
                 "owner": "nikitakit",
                 "repo": "self-attentive-parser",
-                "stars": 913,
+                "stars": 912,
                 "topics": [
                   "ai",
                   "machine-learning",
@@ -753,7 +753,7 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-02-13T15:39:23Z",
-                "open_issues": 5,
+                "open_issues": 9,
                 "owner": "szegedai",
                 "repo": "hun-date-parser",
                 "stars": 10,
@@ -1074,7 +1074,7 @@
                 "id": 1334866216,
                 "language": "Java",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T17:25:16Z",
+                "last_commit": "2027-01-01T11:22:19Z",
                 "open_issues": 0,
                 "owner": "aporkolab",
                 "repo": "Kalliope",
@@ -1184,7 +1184,7 @@
                 "open_issues": 10,
                 "owner": "commonsense",
                 "repo": "conceptnet-numberbatch",
-                "stars": 1324,
+                "stars": 1327,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:16:47.418Z"
@@ -1232,7 +1232,7 @@
                 "open_issues": 11,
                 "owner": "babylonhealth",
                 "repo": "fastText_multilingual",
-                "stars": 1199,
+                "stars": 1200,
                 "topics": [
                   "distributed-representations",
                   "machine-learning",
@@ -1266,10 +1266,10 @@
                     "language": "Python",
                     "license": "Apache-2.0",
                     "last_commit": "2026-10-29T16:42:13Z",
-                    "open_issues": 173,
+                    "open_issues": 208,
                     "owner": "openai",
                     "repo": "gpt-oss",
-                    "stars": 20583,
+                    "stars": 20677,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:16:47.418Z"
@@ -1348,6 +1348,27 @@
                 "topics": []
               },
               "first_seen": "2026-10-22T05:28:45.729Z"
+            },
+            {
+              "node_type": "item",
+              "title": "docai-evals",
+              "description": "reproducible Hungarian document-AI evaluations: invoice key information extraction, morphological minimal pairs, vowel harmony, verse prosody and knowledge hallucination",
+              "children": [],
+              "repo_info": {
+                "archived": false,
+                "description": "Reproducible evaluations for Hungarian document AI: extraction quality, business-critical error gates, model comparisons and DGX Spark (GB10) inference performance.",
+                "homepage": null,
+                "id": 1325089955,
+                "language": "Python",
+                "license": "NOASSERTION",
+                "last_commit": "2026-12-20T20:33:54Z",
+                "open_issues": 0,
+                "owner": "k3net",
+                "repo": "docai-evals",
+                "stars": 4,
+                "topics": []
+              },
+              "first_seen": "2027-01-02T07:16:47.931Z"
             }
           ],
           "description": null,
@@ -1787,7 +1808,7 @@
                     "open_issues": 4,
                     "owner": "alexa",
                     "repo": "massive",
-                    "stars": 581,
+                    "stars": 585,
                     "topics": []
                   },
                   "first_seen": "2026-08-28T12:16:47.418Z"
@@ -1883,7 +1904,7 @@
                 "open_issues": 52,
                 "owner": "kornai",
                 "repo": "4lang",
-                "stars": 42,
+                "stars": 43,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:16:47.418Z"
@@ -2067,10 +2088,10 @@
                 "language": "HTML",
                 "license": "NOASSERTION",
                 "last_commit": "2024-04-22T12:24:13Z",
-                "open_issues": 467,
+                "open_issues": 475,
                 "owner": "nvkelso",
                 "repo": "natural-earth-vector",
-                "stars": 2297,
+                "stars": 2342,
                 "topics": [
                   "dataset",
                   "gis",
@@ -2124,7 +2145,7 @@
                 "open_issues": 10,
                 "owner": "Kyubyong",
                 "repo": "css10",
-                "stars": 495,
+                "stars": 494,
                 "topics": [
                   "dataset",
                   "speech",
@@ -2348,7 +2369,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T22:07:34.688Z",
+    "last_updated": "2027-01-02T07:16:47.931Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of NLP resources for Hungarian",
@@ -2356,11 +2377,11 @@
       "id": 88435597,
       "language": null,
       "license": null,
-      "last_commit": "2026-10-21T14:11:09Z",
-      "open_issues": 0,
+      "last_commit": "2026-12-17T12:50:47Z",
+      "open_issues": 7,
       "owner": "oroszgy",
       "repo": "awesome-hungarian-nlp",
-      "stars": 287,
+      "stars": 289,
       "topics": [
         "awesome",
         "awesome-list",
@@ -2384,7 +2405,7 @@
         "text-mining"
       ]
     },
-    "original_repository_sha": "2f2c4198a5f3e5a5c367307fdbecabcb2e061b5c",
+    "original_repository_sha": "444b24f96d3660c25c0308df6a7946458b2f1ce0",
     "enhanced_repository": "enhansome/enhansome-hungarian-nlp",
     "enhanced_repository_description": null,
     "title": "Awesome NLP Resources for Hungarian with stars"
